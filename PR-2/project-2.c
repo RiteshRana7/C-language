@@ -3,18 +3,31 @@
 #include<stdio.h>
 #include<conio.h>
 
-void main()
+void main() 
 {
 	float score;
 	char grade;	
 	
+	
 	printf("Enter your score : ");
 	scanf("%f",&score);
 	
-    grade = (score>=81 && score<=100)? 'A'
-			:(score>=61 && score<=80)? 'B'
-		    :(score>=41 && score<=60)? 'C'
-			 :(score>=33 && score<=40)?'D' : 'F';
+    if(score<0 || score>100)
+    {
+    	printf("invalid score");
+	}
+	else if(scanf("%c"))
+	{
+		printf("invalid score");
+	}
+    else
+    {
+    	grade =(score>=81 && score<=100)?'A'
+			 :(score>=61 && score<81)? 'B'
+		     :(score>=41 && score<61)? 'C'
+			  :(score>=33 && score<41)?'D' 
+			  :(score>=0 && score<33)? 'F' : 'E';
+			  
 	
 																												   						 																																		
 	printf("Your grade IS : %c.   ",grade);
@@ -40,18 +53,17 @@ void main()
 		case 'F':
 			printf("Sorry, you failed!  ");
 			break;
-			
-		default : 
-			printf("Invalid grade! ");	
+					
 	}
 
 	if(grade == 'A' || grade == 'B' || grade == 'C' || grade == 'D')
 	{
 		printf("  Congratulation! You are eligible for the next level");	
 	}
-	else
+	else if(grade == 'F')
 	{
 		printf("  Plese try again next time");
 	}
-																										   
+
+  }
 }
