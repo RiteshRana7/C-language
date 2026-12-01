@@ -8,15 +8,13 @@ void main()
 	float score;
 	char grade;	
 	
-	
 	printf("Enter your score : ");
-	scanf("%f",&score);
-	
-    if(score<0 || score>100)
-    {
-    	printf("invalid score");
+    if(scanf("%f",&score)!=1) //------ > User input: scanf("%f",&score)
+    								// != means not equal to 1
+    {								// Return 1 -> Condition FALSE -> Not execute
+    	printf("invalid score");	// Return 0 -> Condition TRUE -> Execute and print Invalid score
 	}
-	else if(scanf("%c"))
+	else if(score<0 || score>100)
 	{
 		printf("invalid score");
 	}
