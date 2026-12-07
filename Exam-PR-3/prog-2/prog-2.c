@@ -11,7 +11,7 @@ void main()
 	scanf("%d",&n);
 	
 	do{
-		n = n/10;     //123/ 10 = 12,  12/10 = 2    1/10= 0 than loop stop and count printed  stop
+		n = n/10;     //123/ 10 = 12,  12/10 = 2    2/10= 0 than loop stop and count printed  stop
 		count++;
 	}while(n !=0);   // loop = 0 than loop stop
 	printf("%d",count);
