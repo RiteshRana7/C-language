@@ -5,7 +5,7 @@
 void main()
 {
 	int i,n;
-	int avg = 0;
+	float avg = 0;
 	
 	printf("Enter size of array : ");
 	scanf("%d",&n);
@@ -22,6 +22,6 @@ void main()
 		avg = avg + a[i]; 
 	}
 		avg = avg/n;
-		printf(" average is : %d",avg);
+		printf(" average is : %.2f",avg);
 	
 }
